@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Google Gemini",
+  "Type": "Screen",
+  "Id": "fOQC5f_t2kKYSdo3HBAI3A",
+  "Reference": "DE0RaIRM3USg2HSac2BHVg/fOQC5f_t2kKYSdo3HBAI3A",
+  "ParentRef": "DE0RaIRM3USg2HSac2BHVg/z05FKm5xSEmcEA3ai6VFFw",
+  "Created": "2025-12-04T06:25:57.9780231Z",
+  "Updated": "2025-12-04T06:25:57.9780231Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

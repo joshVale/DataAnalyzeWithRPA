@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="DeeKywqxRUC6dQ-Hkp1W0g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="trustpilot.com/review/binance.com" CVScreenId="644c5ed7-e100-4d1e-bc07-f3c5ba55a743" CvElementArea="98, 532, 27, 27" CvType="CheckBox" DesignTimeRectangle="100, 533, 24, 24" ElementType="CheckBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='star-filter-page-filter-one' tag='INPUT' type='checkbox' class='CDS_Checkbox_checkbox__e00377' aaname='1-star81%' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="4b54ec52-0aa9-43f3-a853-3fc894e555e9" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Binance Reviews | Read Customer Service Reviews of binance.com' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="644c5ed7-e100-4d1e-bc07-f3c5ba55a743" CvElementArea="98, 532, 27, 27" CvTextArea="131, 537, 278, 13" CvTextArgument="1-star 81%" CvType="CheckBox" DesignTimeRectangle="100, 529, 309, 32" ElementType="Text" FuzzySelectorArgument="&lt;webctrl type='' tag='LABEL' class='styles_row__4BwV6' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='1-star&amp;#x9;&amp;#xA;&amp;#x9;81%' /&gt;" Guid="891aa1cd-7773-45ca-b674-f464eebb1146" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2bae640e8f9a1a4ba339f68d135ed0d3.png" xmlns="">0tDswt8HMmEiOlGTjt21X4g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

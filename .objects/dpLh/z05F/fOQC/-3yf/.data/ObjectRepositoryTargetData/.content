@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="2EA9gXU2A069LCvxjE1JWw" Reference="DE0RaIRM3USg2HSac2BHVg/-3yfSdfCBkCVst9pZsX9KQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://www.trustpilot.com/review/binance.com?page=2&amp;stars=1&amp;stars=2" ContentHash="ve32BzcPn0SNMw3Q__miCg" DesignTimeRectangle="83, 26, 1200, 15258" FullSelectorArgument="&lt;webctrl class='styles_columnLayout__jNgLZ' parentid='__next' tag='DIV' /&gt;" Guid="7646d32b-6b85-4a98-a916-f8d5adf07feb" Reference="DE0RaIRM3USg2HSac2BHVg/-3yfSdfCBkCVst9pZsX9KQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Binance Reviews | Read Customer Service Reviews of binance.com | 2 of 100' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="48e449ca7ac20bdfeab3f9632ff1f460.png" xmlns="">02UOgYdr_OU6uy0f2xk-F0A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">ExtractData</x:String>
+    <p:InArgument x:TypeArguments="x:String" x:Key="ExtractDataSettings" xml:space="preserve">&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='name'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column1' Name='rank'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column2' Name='review'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataNextLink' /&gt;
+&lt;/Table&gt;</p:InArgument>
+    <TargetAnchorable x:Key="NextLinkTarget" BrowserURL="trustpilot.com/review/binance.com" CVScreenId="19ef1557-ea04-4568-8d06-c9385b5f44d1" CvElementArea="883, 345, 130, 46" CvTextArea="914, 360, 68, 16" CvTextArgument="Next page" CvType="Button" DesignTimeRectangle="884, 346, 128, 44" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Next page' tag='A' aaname='Next page' /&gt;" FuzzySelectorArgument="&lt;webctrl aria-label='Next page' tag='A' type='' class='link_internal__Eam_b button_button__EM6gX button_m__J8iy5 button_appearance-outline__K_fYw button_squared__ApvnR link_button__5LH_w pagination-link_buttonItem__BQ0JJ pagination-link_next__NdSsd' aaname='Next page' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Next page' /&gt;" Guid="32e73a67-1d84-45f2-bbfc-b534077aea36" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Binance Reviews | Read Customer Service Reviews of binance.com | 2 of 100' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="19ef1557-ea04-4568-8d06-c9385b5f44d1" CvElementArea="883, 345, 130, 46" CvTextArea="914, 360, 68, 16" CvTextArgument="Next page" CvType="Button" DesignTimeRectangle="914, 360, 68, 17" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='__next' parentname='pagination-button-next' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='__next' parentname='pagination-button-next' tag='SPAN' type='' class='typography_prettyStyle__eq6jq typography_heading-xxs__UmE9o typography_appearance-inherit__YnCNb typography_disableResponsiveSizing__z3EGy' aaname='Next page' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:parentname='fuzzy' fuzzylevel:parentname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Next page' /&gt;" Guid="70e9dfe4-fe91-406b-830b-ea5d86b66e03" ImageBase64="" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset X="0" Y="0" />
+      </TargetAnchorable.PointOffset>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="GNUvnQZBcUewl5DrkM-3bQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-8, -8, 1936, 1048" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADrSURBVDhPlVK7DcJQDEwXKoqXHbIALS1VdgBqJoA0bMEAWYGPGIMNGAJRonBn2fASnKB30onk4bPPl5eNoTjXgdTXdITjdoUGlb6mobjUOcRXsNGjNEBYgnfwBqavofbbcNo98Du8hlj1COtsoGzcGtAmcdcOdbI00Od+DQdU4kCbcF+b+I/MpRIHBhwwtNj2D9UJa0qVdYE/AtzsTRCTYnEaT/Vg6cecHtavyWb+zJezhZYNA4LPGpxKsZHutMwHRHZ52ECC6gU8fqlY7AXFZ9A+7fClokXSCwpCCZjUoy4oiqd6sJrvgCx7A7ob7jiz+CgSAAAAAElFTkSuQmCC" Selector="&lt;html app='chrome.exe' title='Binance Reviews | Read Customer Service Reviews of binance.com' /&gt;" Url="https://www.trustpilot.com/review/binance.com?stars=2" Version="V2">
+      <imageRef attrName="InformativeScreenshot" originalValue="9cabf76cf14208eea4b085978823b598.jpg" xmlns="">0QXflWP_zTkCnqvqDd4YTzQ</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

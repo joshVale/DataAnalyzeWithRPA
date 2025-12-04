@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Google Gemini",
+  "Type": "App",
+  "Id": "dpLhdWV7DEOilFNPKkR3hw",
+  "Reference": "DE0RaIRM3USg2HSac2BHVg/dpLhdWV7DEOilFNPKkR3hw",
+  "Created": "2025-12-04T06:25:57.8569776Z",
+  "Updated": "2025-12-04T06:25:57.8569776Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
